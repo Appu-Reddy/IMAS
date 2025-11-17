@@ -257,11 +257,11 @@ NEXT_PUBLIC_GEMINI_CHAT_API = your_gemini_chat_api_key
 
 ## 👥 Team
 
-- Pannala Apuroop Reddy - [@Appu-Reddy](https://github.com/Appu-Reddy) |
-- Putta Rishith Reddy - [@PuttaRishith0608](https://github.com/PuttaRishith0608) |
-- Pavithra Kumar Sahu - [@pavithrakumar22](https://github.com/pavithrakumar22) |
-- Pandit Vivek Kumar - [@Vivek17290](https://github.com/Vivek17290) |
-- Pichapati Adi Aswath Reddy - [@aswath-reddy](https://github.com/aswath-reddy) |
+- Pannala Apuroop Reddy - [@Appu-Reddy](https://github.com/Appu-Reddy)
+- Putta Rishith Reddy - [@PuttaRishith0608](https://github.com/PuttaRishith0608)
+- Pavithra Kumar Sahu - [@pavithrakumar22](https://github.com/pavithrakumar22)
+- Pandit Vivek Kumar - [@Vivek17290](https://github.com/Vivek17290)
+- Pichapati Adi Aswath Reddy - [@aswath-reddy](https://github.com/aswath-reddy)
 
 ---
 
