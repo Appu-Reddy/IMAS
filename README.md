@@ -1,6 +1,6 @@
-# IMAS – Intelligent Medical Agentic System
+# IMB - Intelligent Medical Buddy
 
-**AI-powered platform for intelligent medical assistance and symptom analysis**
+**AI-powered platform for intelligent medical assistance and symptom analysis (Previously, IMAS) **
 
 [Features](#-key-features) • [Architecture](#-architecture) • [Installation](#-installation) • [Usage](#-usage) • [Team](#-team)
 
